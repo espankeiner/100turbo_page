@@ -1,0 +1,21 @@
+/* 🌑 DARK MODE (Picó elegante) */
+.dark {
+  --bg: #0D0D0D;
+  --text: #F2F2F2;
+  --primary: #00E68A;
+  --secondary: #FF2E2E;
+}
+
+/* ☀️ LIGHT MODE */
+.light {
+  --bg: #ffffff;
+  --text: #111111;
+  --primary: #FF6B00;
+  --secondary: #333;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  transition: all 0.3s ease;
+}
